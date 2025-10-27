@@ -1,0 +1,30 @@
+{
+  "configurations" : [
+    {
+      "id" : "38E1D2F5-7321-47DD-B0F7-E6C776D30E0F",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "performanceAntipatternCheckerEnabled" : true,
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:FocusCore.xcodeproj",
+      "identifier" : "5C2E1A472EAE083F00DC3489",
+      "name" : "FocusCore"
+    }
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : false,
+      "target" : {
+        "containerPath" : "container:FocusCore.xcodeproj",
+        "identifier" : "5C30A1282EAE3517006AD75D",
+        "name" : "FocusCoreTests"
+      }
+    }
+  ],
+  "version" : 1
+}

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+    <key>NSAllowsArbitraryLoads</key>
+    <false/>
+	</dict>
+	<key>NSUserNotificationsUsageDescription</key>
+	<string>FocusCore sends helpful reminders to complete your habits and notifies you when unlock sessions are about to expire.</string>
+	<key>CFBundleDevelopmentRegion</key>
+<string>en</string>
+<key>CFBundleLocalizations</key>
+<array>
+    <string>en</string>
+</array>
+<key>UIRequiredDeviceCapabilities</key>
+<array>
+    <string>arm64</string>
+</array>
+
+<key>UISupportedInterfaceOrientations</key>
+<array>
+    <string>UIInterfaceOrientationPortrait</string>
+</array>
+
+<key>UISupportedInterfaceOrientations~ipad</key>
+<array>
+    <string>UIInterfaceOrientationPortrait</string>
+    <string>UIInterfaceOrientationPortraitUpsideDown</string>
+    <string>UIInterfaceOrientationLandscapeLeft</string>
+    <string>UIInterfaceOrientationLandscapeRight</string>
+</array>
+<key>UILaunchScreen</key>
+<dict>
+    <key>UIColorName</key>
+    <string>AccentColor</string>
+    <key>UIImageName</key>
+    <string>AppIcon</string>
+</dict>
+
+<key>UIApplicationSceneManifest</key>
+<dict>
+    <key>UIApplicationSupportsMultipleScenes</key>
+    <false/>
+</dict>
+<key>aps-environment</key>
+<string>development</string>
+<key>com.apple.developer.applesignin</key>
+<array>
+    <string>Default</string>
+</array>
+<key>UIBackgroundModes</key>
+<array>
+    <string>remote-notification</string>
+    <string>processing</string>
+</array>
+</dict>
+</plist>

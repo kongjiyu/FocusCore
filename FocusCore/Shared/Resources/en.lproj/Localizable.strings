@@ -1,0 +1,192 @@
+/* 
+  Localizable.strings
+  FocusCore
+
+  Created on 2025-10-26.
+  
+  English (en) localization strings
+*/
+
+// MARK: - App Name
+"app.name" = "FocusCore";
+"app.tagline" = "Mindful screen time, rewarding habits";
+
+// MARK: - Onboarding
+"onboarding.welcome.title" = "Welcome to FocusCore";
+"onboarding.welcome.subtitle" = "Build better habits, unlock your phone mindfully";
+
+"onboarding.page1.title" = "Track Your Habits";
+"onboarding.page1.description" = "Create healthy offline habits and complete them to earn credits";
+
+"onboarding.page2.title" = "Earn Credits";
+"onboarding.page2.description" = "Build streaks for bonus credits. Stay consistent!";
+
+"onboarding.page3.title" = "Unlock Apps Mindfully";
+"onboarding.page3.description" = "Spend credits to unlock time-limited access to distracting apps";
+
+"onboarding.button.getStarted" = "Get Started";
+"onboarding.button.next" = "Next";
+"onboarding.button.skip" = "Skip";
+
+// MARK: - Tab Bar
+"tab.home" = "Home";
+"tab.habits" = "Habits";
+"tab.focus" = "Focus";
+"tab.analytics" = "Analytics";
+"tab.settings" = "Settings";
+
+// MARK: - Home View
+"home.title" = "FocusCore";
+"home.greeting.morning" = "Good morning";
+"home.greeting.afternoon" = "Good afternoon";
+"home.greeting.evening" = "Good evening";
+"home.stats.credits" = "Credits";
+"home.stats.streak" = "Streak";
+"home.stats.todayHabits" = "Today's Habits";
+"home.quickAction.addHabit" = "Add Habit";
+"home.quickAction.startFocus" = "Start Focus Session";
+
+// MARK: - Habits View
+"habits.title" = "Habits";
+"habits.empty.title" = "No habits yet";
+"habits.empty.message" = "Create your first habit to get started";
+"habits.button.add" = "Add Habit";
+"habits.button.complete" = "Complete";
+"habits.streak.count" = "%d day streak";
+"habits.credit.value" = "%d credits";
+
+// MARK: - Habit Editor
+"habitEditor.title.create" = "New Habit";
+"habitEditor.title.edit" = "Edit Habit";
+"habitEditor.field.name" = "Habit Name";
+"habitEditor.field.name.placeholder" = "e.g., Morning run, Read 30 min";
+"habitEditor.field.icon" = "Icon";
+"habitEditor.field.color" = "Color";
+"habitEditor.field.frequency" = "Frequency";
+"habitEditor.field.creditValue" = "Credit Value";
+"habitEditor.field.requiresPhoto" = "Requires Photo Proof";
+"habitEditor.field.reminder" = "Daily Reminder";
+"habitEditor.frequency.daily" = "Daily";
+"habitEditor.frequency.weekly" = "Weekly";
+"habitEditor.frequency.custom" = "Custom";
+"habitEditor.button.save" = "Save";
+"habitEditor.button.cancel" = "Cancel";
+"habitEditor.button.delete" = "Delete Habit";
+
+// MARK: - Focus Mode View
+"focus.title" = "Focus Mode";
+"focus.blockedApps.title" = "Blocked Apps";
+"focus.blockedApps.empty" = "No apps blocked yet";
+"focus.blockedApps.add" = "Add App";
+"focus.activeSession.title" = "Active Session";
+"focus.activeSession.remaining" = "%@ remaining";
+"focus.button.endSession" = "End Session";
+
+// MARK: - Intervention View
+"intervention.title" = "Take a Mindful Pause";
+"intervention.subtitle" = "You're about to open %@";
+"intervention.balance" = "%d credits available";
+"intervention.unlock.5min" = "5 minutes";
+"intervention.unlock.15min" = "15 minutes";
+"intervention.unlock.30min" = "30 minutes";
+"intervention.unlock.cost" = "%d credits";
+"intervention.button.reflectAndExit" = "Reflect & Exit";
+"intervention.bonus.reflectAndExit" = "+2 bonus credits";
+"intervention.insufficient.title" = "Not Enough Credits";
+"intervention.insufficient.message" = "Complete habits to earn more credits";
+"intervention.success.title" = "Unlocked!";
+"intervention.success.message" = "You have %@ of access";
+
+// MARK: - Analytics View
+"analytics.title" = "Analytics";
+"analytics.section.overview" = "Overview";
+"analytics.section.trends" = "Trends";
+"analytics.section.mood" = "Mood & Wellbeing";
+"analytics.creditTrend.title" = "Credit Balance";
+"analytics.creditTrend.period.week" = "Week";
+"analytics.creditTrend.period.month" = "Month";
+"analytics.creditTrend.period.year" = "Year";
+"analytics.streakCalendar.title" = "Streak Calendar";
+"analytics.moodCorrelation.title" = "Mood vs Screen Time";
+"analytics.timeSaved.title" = "Time Saved";
+"analytics.timeSaved.value" = "%@ saved this week";
+
+// MARK: - Settings View
+"settings.title" = "Settings";
+"settings.section.app" = "App";
+"settings.section.account" = "Account";
+"settings.section.about" = "About";
+"settings.theme" = "Theme";
+"settings.theme.light" = "Light";
+"settings.theme.dark" = "Dark";
+"settings.theme.auto" = "System";
+"settings.notifications" = "Notifications";
+"settings.iCloudSync" = "iCloud Sync";
+"settings.exportData" = "Export Data";
+"settings.deleteAccount" = "Delete Account";
+"settings.version" = "Version";
+"settings.privacyPolicy" = "Privacy Policy";
+"settings.termsOfService" = "Terms of Service";
+"settings.support" = "Support";
+
+// MARK: - Notifications
+"notification.habitReminder.title" = "Time for %@!";
+"notification.habitReminder.body" = "Complete your habit to earn %d credits";
+"notification.unlockExpiring.title" = "Session Ending Soon";
+"notification.unlockExpiring.body" = "Your unlock session ends in 5 minutes";
+"notification.streakRisk.title" = "Don't Lose Your Streak!";
+"notification.streakRisk.body" = "Complete %@ today to maintain your %d-day streak";
+
+// MARK: - Errors
+"error.generic.title" = "Oops!";
+"error.generic.message" = "Something went wrong. Please try again.";
+"error.network.title" = "Connection Error";
+"error.network.message" = "Check your internet connection and try again.";
+"error.insufficientCredits.title" = "Not Enough Credits";
+"error.insufficientCredits.message" = "Complete more habits to earn credits";
+"error.habitAlreadyCompleted.title" = "Already Done!";
+"error.habitAlreadyCompleted.message" = "You've already completed this habit today";
+"error.photoRequired.title" = "Photo Required";
+"error.photoRequired.message" = "This habit requires photo proof";
+
+// MARK: - Alerts
+"alert.deleteHabit.title" = "Delete Habit?";
+"alert.deleteHabit.message" = "This will delete all history for this habit. This action cannot be undone.";
+"alert.deleteAccount.title" = "Delete Account?";
+"alert.deleteAccount.message" = "This will permanently delete all your data. This action cannot be undone.";
+"alert.button.delete" = "Delete";
+"alert.button.cancel" = "Cancel";
+"alert.button.ok" = "OK";
+
+// MARK: - Credits
+"credits.earned" = "Earned %d credits!";
+"credits.spent" = "Spent %d credits";
+"credits.daily.cap" = "Daily cap: %d/%d";
+"credits.bonus.streak" = "+%d%% streak bonus";
+
+// MARK: - Mood Check-In
+"mood.checkin.title" = "How are you feeling?";
+"mood.checkin.rating" = "Rate your mood";
+"mood.checkin.screenTime" = "Estimated screen time today";
+"mood.checkin.notes" = "Notes (optional)";
+"mood.checkin.button.save" = "Save Check-In";
+"mood.emoji.1" = "😞";
+"mood.emoji.2" = "😕";
+"mood.emoji.3" = "😐";
+"mood.emoji.4" = "🙂";
+"mood.emoji.5" = "😄";
+
+// MARK: - Accessibility Labels
+"accessibility.completeHabit" = "Complete habit";
+"accessibility.deleteHabit" = "Delete habit";
+"accessibility.addHabit" = "Add new habit";
+"accessibility.unlockOption" = "Unlock for %@, costs %d credits";
+"accessibility.brainAvatar" = "Brain avatar showing energy level";
+
+// MARK: - Time Formats
+"time.minutes" = "%d min";
+"time.hours" = "%d hr";
+"time.days" = "%d days";
+"time.justNow" = "Just now";
+"time.yesterday" = "Yesterday";
+"time.daysAgo" = "%d days ago";
